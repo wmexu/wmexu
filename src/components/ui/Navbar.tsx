@@ -33,7 +33,7 @@ export default function Navbar() {
       }
       if (headerRef.current) {
         const rect = headerRef.current.getBoundingClientRect();
-        setDrawerTop(rect ? Math.max(56, rect.bottom) : 56);
+        setDrawerTop(rect ? Math.max(80, rect.bottom) : 80);
       }
     };
     updateDimensions();
@@ -219,9 +219,9 @@ export default function Navbar() {
           data-lenis-prevent="true"
           data-lenis-prevent-touch="true"
           style={{ touchAction: "none" }}
-          className="w-full bg-[#000000]/90 backdrop-blur-3xl border-b border-white/[0.06] transition-colors duration-200 shrink-0 h-14 sm:h-16 lg:h-20 select-none"
+          className="w-full bg-[#000000]/90 backdrop-blur-3xl border-b border-white/[0.06] transition-colors duration-200 shrink-0 h-20 select-none"
         >
-          <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 h-14 sm:h-16 lg:h-20 flex items-center justify-between">
+          <div className="max-w-[1440px] mx-auto px-6 sm:px-8 lg:px-12 h-20 flex items-center justify-between">
             {/* Left: w. logo + Navigators */}
             <div className="flex items-center gap-8">
               <button
@@ -229,7 +229,7 @@ export default function Navbar() {
                 data-lenis-prevent="true"
                 data-lenis-prevent-touch="true"
                 style={{ touchAction: "none" }}
-                className="inline-flex items-center justify-center select-none cursor-pointer text-[22px] sm:text-2xl font-normal tracking-tight"
+                className="inline-flex items-center justify-center select-none cursor-pointer text-xl sm:text-2xl font-normal tracking-tight"
                 aria-label="Home"
               >
                 <span className="text-white">
@@ -306,7 +306,7 @@ export default function Navbar() {
             {/* Right Mobile Toggle Button */}
             <button
               onClick={toggleMobileMenu}
-              className="lg:hidden p-2.5 text-white hover:text-zinc-300 transition-colors focus:outline-none flex items-center justify-center scale-110 origin-right"
+              className="lg:hidden p-2.5 text-white hover:text-zinc-300 transition-colors focus:outline-none flex items-center justify-center"
               aria-label={isMobileMenuOpen ? "Close mobile menu" : "Open mobile menu"}
             >
               {isMobileMenuOpen ? (

@@ -126,12 +126,12 @@ export function ProjectsExpandableCards() {
               {active ? (
                 <div
                   data-lenis-prevent="true"
-                  className="fixed inset-0 z-[99999] flex items-center justify-center p-4 sm:p-6 overflow-y-auto overscroll-contain"
+                  className="fixed inset-0 z-[99999] grid place-items-center p-4 sm:p-6 overflow-y-auto overscroll-contain"
                 >
                   <motion.div
                     layoutId={`card-${active.title}-${id}`}
                     ref={ref}
-                    className="w-full max-w-[620px] max-h-[88vh] my-auto flex flex-col bg-[#0a0a0a] border border-white/[0.14] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl relative"
+                    className="w-full max-w-[620px] max-h-[90vh] flex flex-col bg-[#0a0a0a] border border-white/[0.14] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl relative"
                     style={{
                       fontFamily: "var(--font-geist-sans), sans-serif",
                     }}
@@ -148,7 +148,7 @@ export function ProjectsExpandableCards() {
                     {/* Hero Image */}
                     <motion.div
                       layoutId={`image-${active.title}-${id}`}
-                      className="w-full h-60 sm:h-72 relative bg-zinc-950 overflow-hidden shrink-0 border-b border-white/[0.08]"
+                      className="w-full h-64 sm:h-72 relative bg-zinc-950 overflow-hidden shrink-0 border-b border-white/[0.08]"
                     >
                       <img
                         src={active.heroSrc}

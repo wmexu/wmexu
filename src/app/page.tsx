@@ -4,6 +4,7 @@ import React from "react";
 import { DynamicCyberParticles } from "@/components/dynamic/DynamicComponents";
 import HeroTriangle from "@/components/ui/HeroTriangle";
 import BrandLogos from "@/components/ui/BrandLogos";
+import AboutMe from "@/components/ui/AboutMe";
 import RecentlyShipped from "@/components/ui/RecentlyShipped";
 import BuiltByAgentsAndFooter from "@/components/ui/BuiltByAgentsAndFooter";
 import Navbar from "@/components/ui/Navbar";
@@ -176,6 +177,9 @@ export default function Home() {
 
       {/* SECTION 2 (BELOW THE FOLD): Only visible on scrolling down */}
       <main className="relative z-10 w-full">
+        {/* About Me & Github */}
+        <AboutMe />
+
         {/* Recently Shipped Bento Grid */}
         <RecentlyShipped />
 

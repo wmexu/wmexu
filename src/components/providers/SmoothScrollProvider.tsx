@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { ReactLenis } from "lenis/react";
 import React, { ReactNode } from "react";
@@ -16,10 +16,7 @@ export function SmoothScrollProvider({ children }: SmoothScrollProviderProps) {
         duration: 1.2,
         smoothWheel: true,
         wheelMultiplier: 1,
-        syncTouch: true,
-        syncTouchLerp: 0.055,       // Low damping = continuous smooth coasting, no premature 0.2s braking
-        touchInertiaExponent: 1.75, // Rich, generous glide momentum (matching PC scroll scale)
-        touchMultiplier: 1.05,      // Exact normal 1:1 speed when moving finger
+        syncTouch: false,
         easing: (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       }}
     >
@@ -27,4 +24,3 @@ export function SmoothScrollProvider({ children }: SmoothScrollProviderProps) {
     </ReactLenis>
   );
 }
-

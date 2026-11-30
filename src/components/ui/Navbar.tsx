@@ -11,7 +11,7 @@ export default function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [bannerHeight, setBannerHeight] = useState(41);
   const [drawerTop, setDrawerTop] = useState(121);
-  const [activeSection, setActiveSection] = useState<"app" | "skills" | "discuss">("app");
+  const [activeSection, setActiveSection] = useState<"app" | "about" | "skills" | "discuss">("app");
   const bannerRef = useRef<HTMLDivElement>(null);
   const headerRef = useRef<HTMLElement>(null);
   const lenis = useLenis();
@@ -58,6 +58,7 @@ export default function Navbar() {
         return;
       }
 
+      const aboutEl = document.getElementById("about");
       const skillsEl = document.getElementById("skills");
       const discussEl = document.getElementById("discuss");
 
@@ -79,6 +80,14 @@ export default function Navbar() {
         }
       }
 
+      if (aboutEl) {
+        const aboutTop = aboutEl.getBoundingClientRect().top;
+        if (aboutTop <= threshold) {
+          setActiveSection("about");
+          return;
+        }
+      }
+
       setActiveSection("app");
     };
 
@@ -91,6 +100,8 @@ export default function Navbar() {
   const scrollTo = (target: string | number) => {
     if (target === 0) {
       setActiveSection("app");
+    } else if (target === "#about") {
+      setActiveSection("about");
     } else if (target === "#skills") {
       setActiveSection("skills");
     } else if (target === "#discuss") {
@@ -224,7 +235,7 @@ export default function Navbar() {
                 <LiquidGlassLogo text="w." fontSize={28} />
               </button>
 
-              {/* Desktop Navigators (App, Skills, Discuss) with live active section indicator */}
+              {/* Desktop Navigators (App, About me, Skills, Discuss) with live active section indicator */}
               <nav className="hidden lg:flex items-center gap-8 text-[15px] sm:text-base font-normal">
                 <button
                   onClick={() => scrollTo(0)}
@@ -235,6 +246,16 @@ export default function Navbar() {
                   }`}
                 >
                   App
+                </button>
+                <button
+                  onClick={() => scrollTo("#about")}
+                  className={`transition-colors select-none cursor-pointer ${
+                    activeSection === "about"
+                      ? "text-white font-medium-450"
+                      : "text-zinc-400 hover:text-white"
+                  }`}
+                >
+                  About me
                 </button>
                 <button
                   onClick={() => scrollTo("#skills")}
@@ -334,6 +355,18 @@ export default function Navbar() {
               >
                 <span>App</span>
                 <ChevronRight className={`w-5 h-5 transition-colors ${activeSection === "app" ? "text-white" : "text-zinc-500"}`} />
+              </button>
+
+              <button
+                onClick={() => scrollTo("#about")}
+                className={`flex items-center justify-between text-2xl font-normal transition-colors text-left cursor-pointer ${
+                  activeSection === "about"
+                    ? "text-white font-medium-450"
+                    : "text-zinc-400 hover:text-white"
+                }`}
+              >
+                <span>About me</span>
+                <ChevronRight className={`w-5 h-5 transition-colors ${activeSection === "about" ? "text-white" : "text-zinc-500"}`} />
               </button>
 
               <button

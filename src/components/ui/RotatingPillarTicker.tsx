@@ -21,7 +21,10 @@ export default function RotatingPillarTicker() {
   }, []);
 
   return (
-    <div className="h-6 flex items-center justify-center font-mono text-xs sm:text-[13px] text-zinc-400 select-none overflow-hidden">
+    <div
+      className="h-6 flex items-center justify-center font-sans text-xs sm:text-[13px] text-zinc-400 select-none overflow-hidden"
+      style={{ fontFamily: "var(--font-geist-sans), sans-serif" }}
+    >
       <AnimatePresence mode="wait">
         <motion.span
           key={PILLARS[index]}

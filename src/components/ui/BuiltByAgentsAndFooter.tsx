@@ -8,6 +8,7 @@ import {
   SiReact,
 } from "@icons-pack/react-simple-icons";
 import { EncryptedText } from "@/components/ui/encrypted-text";
+import { AliveLink } from "@/components/ui/AliveButton";
 
 interface FooterLink {
   name: string;
@@ -87,17 +88,17 @@ export default function BuiltByAgentsAndFooter() {
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-5 w-full max-w-xs sm:max-w-none mx-auto">
           {/* Discuss an project button directing to Telegram */}
-          <a
+          <AliveLink
             href="https://t.me/wmexu?text=Hello,%20i%20would%20like%20to%20discuss%20a%20project."
             target="_blank"
             rel="noopener noreferrer"
             className="btn-geist w-full sm:w-auto px-7 py-3.5 rounded-full bg-white text-black text-sm sm:text-base font-normal hover:bg-zinc-200 transition-colors shadow-sm text-center inline-flex items-center justify-center select-none"
           >
             Discuss an project
-          </a>
+          </AliveLink>
 
           {/* Explore button with 3 simple-icons (Next.js, TypeScript, React) with 15deg tilted white gradient on black */}
-          <a
+          <AliveLink
             href="https://github.com/wmexu"
             target="_blank"
             rel="noopener noreferrer"
@@ -140,7 +141,7 @@ export default function BuiltByAgentsAndFooter() {
 
             <span>Explore</span>
             <ArrowUpRight className="w-4 h-4 text-zinc-400 group-hover:text-white group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all ml-0.5" />
-          </a>
+          </AliveLink>
         </div>
       </section>
 

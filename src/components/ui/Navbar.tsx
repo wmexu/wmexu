@@ -5,7 +5,7 @@ import { ChevronRight, X } from "lucide-react";
 import { motion, AnimatePresence, useScroll, useTransform } from "motion/react";
 import { useLenis } from "lenis/react";
 import { SiGithub } from "@icons-pack/react-simple-icons";
-import LiquidGlassLogo from "./LiquidGlassLogo";
+import { SquigglyText } from "./squiggly-text";
 
 export default function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -229,10 +229,13 @@ export default function Navbar() {
                 data-lenis-prevent="true"
                 data-lenis-prevent-touch="true"
                 style={{ touchAction: "none" }}
-                className="inline-flex items-center justify-center select-none translate-y-[1px] cursor-pointer"
+                className="inline-flex items-center justify-center select-none cursor-pointer text-xl sm:text-2xl font-normal tracking-tight"
                 aria-label="Home"
               >
-                <LiquidGlassLogo text="w." fontSize={28} />
+                <span className="text-white">
+                  <SquigglyText>wmexu</SquigglyText>
+                </span>
+                <span className="text-zinc-500 font-normal">.xyz</span>
               </button>
 
               {/* Desktop Navigators (App, About me, Skills, Discuss) with live active section indicator */}

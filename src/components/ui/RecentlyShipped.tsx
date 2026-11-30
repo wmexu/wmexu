@@ -90,15 +90,15 @@ export default function RecentlyShipped() {
         </h2>
 
         {/* Bento Grid with smooth spring physics */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-3.5 sm:gap-4 lg:gap-4 items-stretch">
           {/* Card 1: Full/Stack */}
           <BentoCard className="flex">
             <div
               ref={card1Ref}
-              className="w-full h-full rounded-2xl border border-white/[0.08] hover:border-white/[0.18] bg-[#000000] p-5 sm:p-8 lg:p-10 flex flex-col justify-center min-h-[140px] sm:min-h-[220px] lg:min-h-[260px] relative overflow-hidden group transition-colors duration-500"
+              className="w-full h-full rounded-2xl border border-white/[0.08] hover:border-white/[0.18] bg-[#000000] p-5 sm:p-6 lg:p-6.5 flex flex-col justify-center min-h-[130px] sm:min-h-[150px] lg:min-h-[160px] relative overflow-hidden group transition-colors duration-500"
             >
               <h3
-                className="text-xl sm:text-2xl lg:text-[26px] text-white font-medium-450 tracking-tight"
+                className="text-xl sm:text-2xl lg:text-[24px] text-white font-medium-450 tracking-tight mb-2 sm:mb-2.5"
                 style={{
                   fontFamily: "var(--font-geist-sans), sans-serif",
                 }}
@@ -112,7 +112,7 @@ export default function RecentlyShipped() {
                 />
               </h3>
               <p
-                className="text-zinc-400 text-sm sm:text-base mt-2.5 sm:mt-3 font-normal leading-relaxed w-full"
+                className="text-zinc-400 text-sm sm:text-base font-normal leading-normal sm:leading-relaxed w-full"
                 style={{
                   fontFamily: "var(--font-geist-sans), sans-serif",
                 }}
@@ -132,10 +132,10 @@ export default function RecentlyShipped() {
           <BentoCard className="flex">
             <div
               ref={card2Ref}
-              className="w-full h-full rounded-2xl border border-white/[0.08] hover:border-white/[0.18] bg-[#000000] p-5 sm:p-8 lg:p-10 flex flex-col justify-center min-h-[140px] sm:min-h-[220px] lg:min-h-[260px] relative overflow-hidden group transition-colors duration-500"
+              className="w-full h-full rounded-2xl border border-white/[0.08] hover:border-white/[0.18] bg-[#000000] p-5 sm:p-6 lg:p-6.5 flex flex-col justify-center min-h-[130px] sm:min-h-[150px] lg:min-h-[160px] relative overflow-hidden group transition-colors duration-500"
             >
               <h3
-                className="text-xl sm:text-2xl lg:text-[26px] text-white font-medium-450 tracking-tight"
+                className="text-xl sm:text-2xl lg:text-[24px] text-white font-medium-450 tracking-tight mb-2 sm:mb-2.5"
                 style={{
                   fontFamily: "var(--font-geist-sans), sans-serif",
                 }}
@@ -149,7 +149,7 @@ export default function RecentlyShipped() {
                 />
               </h3>
               <p
-                className="text-zinc-400 text-sm sm:text-base mt-2.5 sm:mt-3 font-normal leading-relaxed w-full"
+                className="text-zinc-400 text-sm sm:text-base font-normal leading-normal sm:leading-relaxed w-full"
                 style={{
                   fontFamily: "var(--font-geist-sans), sans-serif",
                 }}
@@ -169,10 +169,10 @@ export default function RecentlyShipped() {
           <BentoCard className="flex">
             <div
               ref={card3Ref}
-              className="w-full h-full rounded-2xl border border-white/[0.08] hover:border-white/[0.18] bg-[#000000] p-5 sm:p-8 lg:p-10 flex flex-col justify-center min-h-[140px] sm:min-h-[220px] lg:min-h-[260px] relative overflow-hidden group transition-colors duration-500"
+              className="w-full h-full rounded-2xl border border-white/[0.08] hover:border-white/[0.18] bg-[#000000] p-5 sm:p-6 lg:p-6.5 flex flex-col justify-center min-h-[130px] sm:min-h-[150px] lg:min-h-[160px] relative overflow-hidden group transition-colors duration-500"
             >
               <h3
-                className="text-xl sm:text-2xl lg:text-[26px] text-white font-medium-450 tracking-tight"
+                className="text-xl sm:text-2xl lg:text-[24px] text-white font-medium-450 tracking-tight mb-2 sm:mb-2.5"
                 style={{
                   fontFamily: "var(--font-geist-sans), sans-serif",
                 }}
@@ -186,7 +186,7 @@ export default function RecentlyShipped() {
                 />
               </h3>
               <p
-                className="text-zinc-400 text-sm sm:text-base mt-2.5 sm:mt-3 font-normal leading-relaxed w-full"
+                className="text-zinc-400 text-sm sm:text-base font-normal leading-normal sm:leading-relaxed w-full"
                 style={{
                   fontFamily: "var(--font-geist-sans), sans-serif",
                 }}

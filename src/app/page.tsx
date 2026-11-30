@@ -12,6 +12,7 @@ import RotatingPillarTicker from "@/components/ui/RotatingPillarTicker";
 import { SquigglyText } from "@/components/ui/squiggly-text";
 import { EncryptedText } from "@/components/ui/encrypted-text";
 import { SiGithub } from "@icons-pack/react-simple-icons";
+import { AliveLink } from "@/components/ui/AliveButton";
 
 export default function Home() {
   return (
@@ -61,7 +62,7 @@ export default function Home() {
                 </h1>
 
                 <div className="flex items-center gap-4">
-                  <a
+                  <AliveLink
                     href="https://github.com/wmexu"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -69,15 +70,15 @@ export default function Home() {
                   >
                     <SiGithub className="w-4 h-4 text-black shrink-0 -translate-y-[1px]" color="currentColor" />
                     <span>Github</span>
-                  </a>
-                  <a
+                  </AliveLink>
+                  <AliveLink
                     href="https://t.me/wmexu?text=Hello,%20i%20would%20like%20to%20discuss%20a%20project."
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn-geist inline-flex items-center justify-center px-6 py-3 rounded-full bg-zinc-950/80 border border-white/[0.14] hover:border-white/[0.28] text-zinc-300 hover:text-white text-sm sm:text-base font-normal transition-colors"
                   >
                     Order app
-                  </a>
+                  </AliveLink>
                 </div>
               </div>
 
@@ -148,7 +149,7 @@ export default function Home() {
 
             {/* 4. Full-Width Stacked CTA Buttons fully visible on initial spawn */}
             <div className="w-full flex flex-col gap-2.5 max-w-xs sm:max-w-sm mx-auto">
-              <a
+              <AliveLink
                 href="https://github.com/wmexu"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -156,15 +157,15 @@ export default function Home() {
               >
                 <SiGithub className="w-4 h-4 text-black shrink-0 -translate-y-[1px]" color="currentColor" />
                 <span>Github</span>
-              </a>
-              <a
+              </AliveLink>
+              <AliveLink
                 href="https://t.me/wmexu?text=Hello,%20i%20would%20like%20to%20discuss%20a%20project."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-geist w-full py-3 rounded-full bg-zinc-950 border border-white/[0.14] hover:border-white/[0.28] text-white text-sm font-normal text-center transition-colors"
               >
                 Order app
-              </a>
+              </AliveLink>
             </div>
           </div>
         </section>

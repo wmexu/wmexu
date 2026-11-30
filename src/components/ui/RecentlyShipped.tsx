@@ -68,7 +68,7 @@ export default function RecentlyShipped() {
   const CARD_DURATION_MS = 650;
 
   return (
-    <section id="skills" className="w-full py-16 sm:py-28 scroll-mt-24">
+    <section id="skills" className="w-full pt-12 sm:pt-20 pb-16 sm:pb-28 scroll-mt-24">
       <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
         {/* Section Heading with 450 weight and clean spacing */}
         <h2
@@ -90,15 +90,15 @@ export default function RecentlyShipped() {
         </h2>
 
         {/* Bento Grid with smooth spring physics */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 items-stretch">
           {/* Card 1: Full/Stack */}
           <BentoCard className="flex">
             <div
               ref={card1Ref}
-              className="w-full h-full rounded-2xl border border-white/[0.08] hover:border-white/[0.18] bg-[#000000] p-7 sm:p-10 lg:p-12 flex flex-col justify-center min-h-[220px] sm:min-h-[260px] lg:min-h-[280px] relative overflow-hidden group transition-colors duration-500"
+              className="w-full h-full rounded-2xl border border-white/[0.08] hover:border-white/[0.18] bg-[#000000] p-5 sm:p-8 lg:p-10 flex flex-col justify-center min-h-[140px] sm:min-h-[220px] lg:min-h-[260px] relative overflow-hidden group transition-colors duration-500"
             >
               <h3
-                className="text-2xl sm:text-3xl lg:text-[28px] text-white font-medium-450 tracking-tight"
+                className="text-xl sm:text-2xl lg:text-[26px] text-white font-medium-450 tracking-tight"
                 style={{
                   fontFamily: "var(--font-geist-sans), sans-serif",
                 }}
@@ -112,13 +112,13 @@ export default function RecentlyShipped() {
                 />
               </h3>
               <p
-                className="text-zinc-400 text-sm sm:text-base lg:text-lg mt-3 sm:mt-4 font-normal leading-relaxed w-full"
+                className="text-zinc-400 text-sm sm:text-base mt-2.5 sm:mt-3 font-normal leading-relaxed w-full"
                 style={{
                   fontFamily: "var(--font-geist-sans), sans-serif",
                 }}
               >
                 <EncryptedText
-                  text="full-stack is the architecture for building complete, production-grade applications."
+                  text="Architecting scalable, production-grade full-stack web applications with modern frontend and backend infrastructure."
                   encryptedClassName="text-zinc-600"
                   revealedClassName="text-zinc-400"
                   inView={card1InView}
@@ -132,10 +132,10 @@ export default function RecentlyShipped() {
           <BentoCard className="flex">
             <div
               ref={card2Ref}
-              className="w-full h-full rounded-2xl border border-white/[0.08] hover:border-white/[0.18] bg-[#000000] p-7 sm:p-10 lg:p-12 flex flex-col justify-center min-h-[220px] sm:min-h-[260px] lg:min-h-[280px] relative overflow-hidden group transition-colors duration-500"
+              className="w-full h-full rounded-2xl border border-white/[0.08] hover:border-white/[0.18] bg-[#000000] p-5 sm:p-8 lg:p-10 flex flex-col justify-center min-h-[140px] sm:min-h-[220px] lg:min-h-[260px] relative overflow-hidden group transition-colors duration-500"
             >
               <h3
-                className="text-2xl sm:text-3xl lg:text-[28px] text-white font-medium-450 tracking-tight"
+                className="text-xl sm:text-2xl lg:text-[26px] text-white font-medium-450 tracking-tight"
                 style={{
                   fontFamily: "var(--font-geist-sans), sans-serif",
                 }}
@@ -149,13 +149,13 @@ export default function RecentlyShipped() {
                 />
               </h3>
               <p
-                className="text-zinc-400 text-sm sm:text-base lg:text-lg mt-3 sm:mt-4 font-normal leading-relaxed w-full"
+                className="text-zinc-400 text-sm sm:text-base mt-2.5 sm:mt-3 font-normal leading-relaxed w-full"
                 style={{
                   fontFamily: "var(--font-geist-sans), sans-serif",
                 }}
               >
                 <EncryptedText
-                  text="Developing fast, interactive, and responsive user interfaces with Next.js, React, and custom styling."
+                  text="Developing fast, interactive, and responsive user interfaces with modern Next.js, React, and clean motion design."
                   encryptedClassName="text-zinc-600"
                   revealedClassName="text-zinc-400"
                   inView={card2InView}
@@ -169,10 +169,10 @@ export default function RecentlyShipped() {
           <BentoCard className="flex">
             <div
               ref={card3Ref}
-              className="w-full h-full rounded-2xl border border-white/[0.08] hover:border-white/[0.18] bg-[#000000] p-7 sm:p-10 lg:p-12 flex flex-col justify-center min-h-[220px] sm:min-h-[260px] lg:min-h-[280px] relative overflow-hidden group transition-colors duration-500"
+              className="w-full h-full rounded-2xl border border-white/[0.08] hover:border-white/[0.18] bg-[#000000] p-5 sm:p-8 lg:p-10 flex flex-col justify-center min-h-[140px] sm:min-h-[220px] lg:min-h-[260px] relative overflow-hidden group transition-colors duration-500"
             >
               <h3
-                className="text-2xl sm:text-3xl lg:text-[28px] text-white font-medium-450 tracking-tight"
+                className="text-xl sm:text-2xl lg:text-[26px] text-white font-medium-450 tracking-tight"
                 style={{
                   fontFamily: "var(--font-geist-sans), sans-serif",
                 }}
@@ -186,7 +186,7 @@ export default function RecentlyShipped() {
                 />
               </h3>
               <p
-                className="text-zinc-400 text-sm sm:text-base lg:text-lg mt-3 sm:mt-4 font-normal leading-relaxed w-full"
+                className="text-zinc-400 text-sm sm:text-base mt-2.5 sm:mt-3 font-normal leading-relaxed w-full"
                 style={{
                   fontFamily: "var(--font-geist-sans), sans-serif",
                 }}

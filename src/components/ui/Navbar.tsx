@@ -33,7 +33,7 @@ export default function Navbar() {
       }
       if (headerRef.current) {
         const rect = headerRef.current.getBoundingClientRect();
-        setDrawerTop(rect ? Math.max(80, rect.bottom) : 80);
+        setDrawerTop(rect ? Math.max(56, rect.bottom) : 56);
       }
     };
     updateDimensions();
@@ -219,9 +219,9 @@ export default function Navbar() {
           data-lenis-prevent="true"
           data-lenis-prevent-touch="true"
           style={{ touchAction: "none" }}
-          className="w-full bg-[#000000]/90 backdrop-blur-3xl border-b border-white/[0.06] transition-colors duration-200 shrink-0 h-20 select-none"
+          className="w-full bg-[#000000]/90 backdrop-blur-3xl border-b border-white/[0.06] transition-colors duration-200 shrink-0 h-14 sm:h-16 lg:h-20 select-none"
         >
-          <div className="max-w-[1440px] mx-auto px-6 sm:px-8 lg:px-12 h-20 flex items-center justify-between">
+          <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 h-14 sm:h-16 lg:h-20 flex items-center justify-between">
             {/* Left: w. logo + Navigators */}
             <div className="flex items-center gap-8">
               <button

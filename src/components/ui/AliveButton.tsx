@@ -1,7 +1,6 @@
 "use client";
 
-import React, { useRef, useState } from "react";
-import { useOutsideClick } from "@/hooks/use-outside-click";
+import React from "react";
 import { cn } from "@/lib/utils";
 
 interface AliveLinkProps extends React.AnchorHTMLAttributes<HTMLAnchorElement> {
@@ -11,26 +10,12 @@ interface AliveLinkProps extends React.AnchorHTMLAttributes<HTMLAnchorElement> {
 export function AliveLink({
   children,
   className,
-  onClick,
   ...props
 }: AliveLinkProps) {
-  const [isExpanded, setIsExpanded] = useState(false);
-  const ref = useRef<HTMLAnchorElement>(null);
-
-  useOutsideClick(ref, () => {
-    setIsExpanded(false);
-  });
-
   return (
     <a
-      ref={ref}
-      onClick={(e) => {
-        setIsExpanded(true);
-        onClick?.(e);
-      }}
       className={cn(
-        "transition-transform duration-500 ease-out select-none",
-        isExpanded ? "scale-[1.10]" : "scale-100",
+        "transition-transform duration-500 ease-out select-none hover:scale-[1.03] active:scale-100",
         className
       )}
       {...props}

@@ -229,7 +229,7 @@ export default function Navbar() {
                 data-lenis-prevent="true"
                 data-lenis-prevent-touch="true"
                 style={{ touchAction: "none" }}
-                className="inline-flex items-center justify-center select-none cursor-pointer text-xl sm:text-2xl font-normal tracking-tight"
+                className="inline-flex items-center justify-center select-none cursor-pointer text-[22px] sm:text-2xl font-normal tracking-tight"
                 aria-label="Home"
               >
                 <span className="text-white">
@@ -306,7 +306,7 @@ export default function Navbar() {
             {/* Right Mobile Toggle Button */}
             <button
               onClick={toggleMobileMenu}
-              className="lg:hidden p-2.5 text-white hover:text-zinc-300 transition-colors focus:outline-none flex items-center justify-center"
+              className="lg:hidden p-2.5 text-white hover:text-zinc-300 transition-colors focus:outline-none flex items-center justify-center scale-110 origin-right"
               aria-label={isMobileMenuOpen ? "Close mobile menu" : "Open mobile menu"}
             >
               {isMobileMenuOpen ? (

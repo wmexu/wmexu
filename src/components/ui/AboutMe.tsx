@@ -106,7 +106,7 @@ export default function AboutMe() {
             <div className="flex items-center gap-2 mb-4 sm:mb-6">
               <span
                 className="text-xs sm:text-sm uppercase text-zinc-400 font-normal"
-                style={{ letterSpacing: "-1.5px" }}
+                style={{ letterSpacing: "0px" }}
               >
                 My Social Media
               </span>

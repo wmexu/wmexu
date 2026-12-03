@@ -13,7 +13,6 @@ import { ProjectsExpandableCards } from "@/components/ui/ProjectsExpandableCards
 import { useInView } from "motion/react";
 
 const PERSONAL_INFO = [
-  { label: "Age", value: "14 years old" },
   { label: "Country", value: "Kazakhstan" },
   { label: "City", value: "Almaty" },
   { label: "Languages", value: "Russian, English" },
@@ -81,7 +80,7 @@ export default function AboutMe() {
           </h1>
 
           {/* Minimalist Personal Info with balanced golden-middle sizing */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-y border-white/[0.08] divide-y sm:divide-y-0 sm:divide-x divide-white/[0.08] mb-12 sm:mb-16">
+          <div className="grid grid-cols-1 sm:grid-cols-3 border-y border-white/[0.08] divide-y sm:divide-y-0 sm:divide-x divide-white/[0.08] mb-12 sm:mb-16">
             {PERSONAL_INFO.map((item, index) => (
               <div
                 key={item.label}
